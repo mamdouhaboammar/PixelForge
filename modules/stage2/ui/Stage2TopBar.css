@@ -1,0 +1,136 @@
+/**
+ * Stage2 UI - Top Bar Styles
+ */
+
+.stage2-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 16px;
+    background: var(--bg-primary, #fff);
+    border-bottom: 1px solid var(--border-color, #e0e0e0);
+    gap: 16px;
+}
+
+.stage2-topbar-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.stage2-topbar-center {
+    flex: 1;
+    justify-content: center;
+}
+
+.stage2-topbar-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+    color: var(--text-primary, #1a1a1a);
+}
+
+.stage2-topbar-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    cursor: pointer;
+    color: var(--text-secondary, #666);
+    font-size: 13px;
+    transition: all 0.15s;
+}
+
+.stage2-topbar-btn:hover:not(:disabled) {
+    background: var(--bg-hover, #f0f0f0);
+    color: var(--text-primary, #1a1a1a);
+}
+
+.stage2-topbar-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.stage2-topbar-btn-primary {
+    background: var(--primary, #2563eb);
+    color: white;
+}
+
+.stage2-topbar-btn-primary:hover:not(:disabled) {
+    background: var(--primary-hover, #1d4ed8);
+    color: white;
+}
+
+.stage2-topbar-divider {
+    width: 1px;
+    height: 20px;
+    background: var(--border-color, #e0e0e0);
+    margin: 0 4px;
+}
+
+.stage2-topbar-zoom {
+    min-width: 48px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-secondary, #666);
+    font-variant-numeric: tabular-nums;
+}
+
+/* Dropdown */
+.stage2-topbar-dropdown {
+    position: relative;
+}
+
+.stage2-topbar-dropdown-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin-top: 4px;
+    background: var(--bg-primary, #fff);
+    border: 1px solid var(--border-color, #e0e0e0);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.15s;
+    z-index: 100;
+}
+
+.stage2-topbar-dropdown:hover .stage2-topbar-dropdown-menu,
+.stage2-topbar-dropdown:focus-within .stage2-topbar-dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+}
+
+.stage2-topbar-dropdown-menu button {
+    display: block;
+    width: 100%;
+    padding: 8px 16px;
+    text-align: left;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+    color: var(--text-primary, #1a1a1a);
+    white-space: nowrap;
+}
+
+.stage2-topbar-dropdown-menu button:hover {
+    background: var(--bg-hover, #f0f0f0);
+}
+
+.stage2-topbar-dropdown-menu button:first-child {
+    border-radius: 8px 8px 0 0;
+}
+
+.stage2-topbar-dropdown-menu button:last-child {
+    border-radius: 0 0 8px 8px;
+}
+
+/* Spinner */
+.stage2-spin {
+    animation: spin 1s linear infinite;
+}

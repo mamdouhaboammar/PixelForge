@@ -1,0 +1,16 @@
+/**
+ * Stage2 UI - Canvas Styles
+ */
+
+.stage2-canvas {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.stage2-canvas canvas {
+    border-radius: 8px;
+}

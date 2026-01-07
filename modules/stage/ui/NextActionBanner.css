@@ -1,0 +1,158 @@
+/**
+ * © OpenOps Studio
+ * Created by Mamdouh Aboammar
+ * LinkedIn: https://www.linkedin.com/in/mamdouh-aboammar
+ */
+
+/**
+ * PixelForge Stage - NextActionBanner Styles
+ */
+
+.next-action-banner {
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(139, 92, 246, 0.1));
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+  transition: all 0.2s ease;
+}
+
+.next-action-banner.rendering {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.1), rgba(234, 88, 12, 0.1));
+  border-color: rgba(245, 158, 11, 0.3);
+}
+
+.next-action-banner.done {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(5, 150, 105, 0.1));
+  border-color: rgba(16, 185, 129, 0.3);
+}
+
+.next-action-banner.error {
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.1), rgba(220, 38, 38, 0.1));
+  border-color: rgba(239, 68, 68, 0.3);
+}
+
+.banner-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.banner-icon {
+  width: 20px;
+  height: 20px;
+  color: var(--color-primary, #6366f1);
+  flex-shrink: 0;
+}
+
+.next-action-banner.rendering .banner-icon {
+  color: #f59e0b;
+}
+
+.next-action-banner.done .banner-icon {
+  color: #10b981;
+}
+
+.next-action-banner.error .banner-icon {
+  color: #ef4444;
+}
+
+.banner-icon.spin {
+  animation: spin 1.2s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.banner-message {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text, #1f2937);
+}
+
+.banner-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+.banner-action.upload {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+}
+
+.banner-action.upload:hover {
+  background: linear-gradient(135deg, #4f52c4, #7656d6);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+.banner-action.object {
+  background: linear-gradient(135deg, #3b82f6, #6366f1);
+  color: white;
+}
+
+.banner-action.object:hover {
+  background: linear-gradient(135deg, #2563eb, #4f52c4);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+.banner-action.compose {
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: white;
+}
+
+.banner-action.compose:hover {
+  background: linear-gradient(135deg, #059669, #047857);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+.banner-progress {
+  margin-top: 12px;
+  height: 4px;
+  background: rgba(245, 158, 11, 0.2);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #f59e0b, #ea580c);
+  border-radius: 2px;
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  .next-action-banner {
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.15), rgba(139, 92, 246, 0.15));
+    border-color: rgba(99, 102, 241, 0.3);
+  }
+  
+  .banner-message {
+    color: #e5e7eb;
+  }
+}
+
+/* RTL Support */
+[dir="rtl"] .next-action-banner {
+  direction: rtl;
+}
+
+[dir="rtl"] .banner-content {
+  flex-direction: row-reverse;
+}

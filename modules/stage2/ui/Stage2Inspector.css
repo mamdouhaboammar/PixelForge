@@ -1,0 +1,149 @@
+/**
+ * Stage2 UI - Inspector Styles
+ */
+
+.stage2-inspector {
+    width: 220px;
+    background: var(--bg-primary, #fff);
+    border-left: 1px solid var(--border-color, #e0e0e0);
+    padding: 16px;
+    overflow-y: auto;
+}
+
+.stage2-inspector-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border-color, #e0e0e0);
+}
+
+.stage2-inspector-type {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-primary, #1a1a1a);
+}
+
+.stage2-inspector-delete {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: var(--text-secondary, #666);
+    transition: all 0.15s;
+}
+
+.stage2-inspector-delete:hover {
+    background: var(--error-bg, #fef2f2);
+    color: var(--error, #dc2626);
+}
+
+.stage2-inspector-section {
+    margin-bottom: 16px;
+}
+
+.stage2-inspector-label {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--text-tertiary, #999);
+    margin-bottom: 8px;
+}
+
+.stage2-inspector-row {
+    display: flex;
+    gap: 8px;
+}
+
+.stage2-inspector-field {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 8px;
+    background: var(--bg-secondary, #f5f5f5);
+    border-radius: 6px;
+}
+
+.stage2-inspector-field span {
+    font-size: 11px;
+    color: var(--text-tertiary, #999);
+    min-width: 14px;
+}
+
+.stage2-inspector-field input[type="number"] {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+    font-size: 12px;
+    color: var(--text-primary, #1a1a1a);
+    font-variant-numeric: tabular-nums;
+}
+
+.stage2-inspector-field input[type="number"]:focus {
+    outline: none;
+}
+
+.stage2-inspector-field input[type="color"] {
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.stage2-inspector-textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid var(--border-color, #e0e0e0);
+    border-radius: 6px;
+    font-size: 12px;
+    font-family: inherit;
+    resize: vertical;
+    margin-bottom: 8px;
+}
+
+.stage2-inspector-textarea:focus {
+    outline: none;
+    border-color: var(--primary, #2563eb);
+}
+
+.stage2-inspector-slider {
+    width: 100%;
+    cursor: pointer;
+}
+
+.stage2-inspector-layer-btns {
+    display: flex;
+    gap: 4px;
+}
+
+.stage2-inspector-layer-btns button {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    background: var(--bg-secondary, #f5f5f5);
+    border: 1px solid transparent;
+    border-radius: 6px;
+    cursor: pointer;
+    color: var(--text-secondary, #666);
+    transition: all 0.15s;
+}
+
+.stage2-inspector-layer-btns button:hover {
+    background: var(--bg-hover, #e8e8e8);
+    color: var(--text-primary, #1a1a1a);
+}
